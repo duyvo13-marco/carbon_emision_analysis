@@ -25,6 +25,8 @@ Result
 | 10222-1-2013 | 83         | 28         | 8                 | 2013 | Office Chair                                                    | 20.68     | 73                   | 80.63                      | 17.36                        | 2.01                         | 
 | 10261-1-2017 | 14         | 16         | 25                | 2017 | Multifunction Printers                                          | 110       | 1488                 | 30.65                      | 5.51                         | 63.84                        | 
 | 10261-2-2017 | 14         | 16         | 25                | 2017 | Multifunction Printers                                          | 110       | 1818                 | 25.08                      | 4.51                         | 70.41                        | 
+
+
 ### Table 'Companies'
 Query
 ```sql
@@ -110,6 +112,8 @@ Result
 | Mercedes-Benz S-Class (S 500)                                                                                                      | 85000.00                  | 
 | Mercedes-Benz SL (SL 350)                                                                                                          | 72000.00                  | 
 
+	Wind Turbine, Land Cruiser Prado. FJ Cruiser. Dyna trucks. Toyoace.IMV def unit,  Retaining wall structure with a main wall (sheet pile): 136 tonnes of steel sheet piles and 4 tonnes of tierods per 100 meter wall TCDE, Mercedes-Benz GLE (GLE 500 4MATIC), Mercedes-Benz S-Class (S 500), Mercedes-Benz SL (SL 350) contribute the most to carbon emissions.
+	
 ### What are the industry groups of these products?
 Query
 ```sql
@@ -136,6 +140,7 @@ Result
 | Mercedes-Benz S-Class (S 500)                                                                                                      | Automobiles & Components           | 85000.00                  | 
 | Mercedes-Benz SL (SL 350)                                                                                                          | Automobiles & Components           | 72000.00                  | 
 
+	the industry groups of products contribute the most to carbon emissions are Electrical Equipment and Machinery, Automobiles & Components, Automobiles & Components.
 ### What are the industries with the highest contribution to carbon emissions?
 Query
 ```sql
@@ -162,6 +167,7 @@ Result
 | Audi A6                                                                                                                            | Automobiles & Components           | 111282.00                 | 
 | Average of all GM vehicles produced and used in the 10 year life-cycle.                                                            | Automobiles & Components           | 100621.00                 | 
 
+	The industries with the highest contribution to carbon emissions are Electrical Equipment and Machinery, Materials, Automobiles & Components, Capital Goods, Automobiles & Components.   	
 ### What are the companies with the highest contribution to carbon emissions?
 Query
 ```sql
@@ -188,6 +194,7 @@ Result
 | Audi A6                                                                                                                            | "Daikin Industries, Ltd."               | 111282.00                 | 
 | Average of all GM vehicles produced and used in the 10 year life-cycle.                                                            | "Daikin Industries, Ltd."               | 100621.00                 | 
 
+	The companies with the highest contribution to carbon emissions are Interface, Inc., Osaka Gas Co., Ltd, Daikin Industries, Ltd., Osaka Gas Co., Ltd., Elitegroup computer systems co., Ltd.
 ### What are the countries with the highest contribution to carbon emissions?
 Query
 ```sql
@@ -214,6 +221,7 @@ Result
 | Audi A6                                                                                                                            | Colombia     | 111282.00                 | 
 | Average of all GM vehicles produced and used in the 10 year life-cycle.                                                            | Colombia     | 100621.00                 | 
 
+	The countries with the highest contribution to carbon emission are Indonesia, Malaysia, Colombia, Finland.
 ### What is the trend of carbon footprints (PCFs) over the years?
 Query
 ```sql
